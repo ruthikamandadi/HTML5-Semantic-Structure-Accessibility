@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- SEO Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ruthika Portfolio</title>
+
+    <meta name="description"
+          content="Accessible personal portfolio website built using semantic HTML5 and WCAG accessibility standards.">
+
+    <meta name="keywords"
+          content="portfolio, web developer, HTML5, CSS3, accessibility, semantic website">
+
+    <meta name="author" content="Ruthika">
+
+    <!-- Open Graph SEO -->
+    <meta property="og:title" content="Ruthika Portfolio">
+    <meta property="og:description"
+          content="Semantic and accessible portfolio website">
+    <meta property="og:type" content="website">
+
+    <style>
+
+        /* =========================
+           BASIC RESET
+        ========================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* =========================
+           BODY
+        ========================== */
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #ffffff;
+            color: #111111;
+            padding: 20px;
+        }
+
+        /* =========================
+           SKIP LINK
+        ========================== */
+
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 10px;
+            background-color: black;
+            color: white;
+            padding: 10px;
+            text-decoration: none;
+        }
+
+        .skip-link:focus {
+            left: 10px;
+        }
+
+        /* =========================
+           HEADER
+        ========================== */
+
+        header {
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        /* =========================
+           NAVIGATION
+        ========================== */
+
+        nav ul {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: black;
+            padding: 5px;
+        }
+
+        nav a:hover,
+        nav a:focus {
+            outline: 2px solid black;
+        }
+
+        /* =========================
+           MAIN CONTENT
+        ========================== */
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        article {
+            margin-top: 10px;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        /* =========================
+           FORM
+        ========================== */
+
+        form {
+            max-width: 500px;
+        }
+
+        form div {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input,
+        textarea,
+        button {
+            width: 100%;
+            padding: 10px;
+            font-size: 1rem;
+        }
+
+        input:focus,
+        textarea:focus,
+        button:focus {
+            outline: 3px solid black;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        /* =========================
+           FOOTER
+        ========================== */
+
+        footer {
+            margin-top: 40px;
+            border-top: 1px solid #cccccc;
+            padding-top: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Skip Navigation -->
+    <a href="#main-content" class="skip-link">
+        Skip to Main Content
+    </a>
+
+    <!-- HEADER -->
+    <header role="banner">
+
+        <h1>Ruthika Portfolio</h1>
+
+        <!-- NAVIGATION -->
+        <nav aria-label="Main Navigation">
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
+
+        <!-- HOME SECTION -->
+        <section id="home" aria-labelledby="home-heading">
+
+            <h2 id="home-heading">Welcome</h2>
+
+            <p>
+                Hello! I am Ruthika, a web development student passionate
+                about creating accessible and semantic websites.
+            </p>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" aria-labelledby="about-heading">
+
+            <h2 id="about-heading">About Me</h2>
+
+            <article>
+
+                <p>
+                    I specialize in HTML5, CSS3, Python, SQL,
+                    and modern web accessibility standards.
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section aria-labelledby="skills-heading">
+
+            <h2 id="skills-heading">Skills</h2>
+
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>SQL</li>
+            </ul>
+
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" aria-labelledby="projects-heading">
+
+            <h2 id="projects-heading">Projects</h2>
+
+            <article>
+
+                <h3>Portfolio Website</h3>
+
+                <p>
+                    Responsive and accessible portfolio website using semantic HTML5.
+                </p>
+
+            </article>
+
+            <article>
+
+                <h3>Student Database System</h3>
+
+                <p>
+                    SQL project for managing student records efficiently.
+                </p>
+
+            </article>
+
+            <article>
+
+                <h3>Python Automation Tool</h3>
+
+                <p>
+                    Python scripts for automating repetitive tasks.
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" aria-labelledby="contact-heading">
+
+            <h2 id="contact-heading">Contact Me</h2>
+
+            <!-- Accessible Form -->
+            <form action="#" method="post" aria-label="Contact Form">
+
+                <div>
+
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        required
+                        autocomplete="name"
+                    >
+
+                </div>
+
+                <div>
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required
+                        autocomplete="email"
+                    >
+
+                </div>
+
+                <div>
+
+                    <label for="message">Message</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        required
+                    ></textarea>
+
+                </div>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer role="contentinfo">
+
+        <p>
+            &copy; 2026 Ruthika. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
